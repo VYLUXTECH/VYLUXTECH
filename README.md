@@ -48,7 +48,7 @@
 <table>
 <tr>
 <td align="center" width="50%"><a href="https://avax.vxlabs.us.ci"><img src="./assets/products/queen-avax.svg" width="100%" alt="QUEEN AVAX — multi-session WhatsApp bot with AI chat, media tools & downloaders"></a></td>
-<td align="center" width="50%"><a href="https://muno.vxlabs.us.ci"><img src="./assets/products/muno.svg" width="100%" alt="MUNO — VJ-translated movies with direct MP4 streaming & downloads"></a></td>
+<td align="center" width="50%"><a href="https://academy.vxlabs.us.ci"><img src="./assets/products/academy.svg" width="100%" alt="VX TECH ACADEMY — online tech school: AI, coding & design courses, live classes and an AI tutor"></a></td>
 </tr>
 <tr>
 <td align="center" width="50%"><a href="https://schoolportal.indevs.in"><img src="./assets/products/school-portal.svg" width="100%" alt="SCHOOL PORTAL — AI-native school management platform"></a></td>
@@ -56,9 +56,7 @@
 </tr>
 </table>
 
-**More of what we build and run** — [vxlabs.us.ci](https://vxlabs.us.ci)
-
-**Services (7 verticals):** Video Production · Web & Mobile · AI / Machine Learning · Automation & Bots · Cybersecurity · Financial Tech · SaaS
+**Services (8 verticals):** Video Production & Camera · Web & Mobile · AI & Machine Learning · Automation & Bots · Cybersecurity · Financial Technology · Software as a Service · Training & Mentorship
 
 ---
 
@@ -88,11 +86,11 @@
 ║──────────────────────────────────────────────────────────────║
 ║  » REST API Design & Development   [Node.js / Express]       ║
 ║  » Full-Stack Web Development      [React / Vite / Tailwind] ║
+║  » Bots & Messaging                [WhatsApp / Baileys]      ║
 ║  » Scrapers & Automation           [Puppeteer / CDP]         ║
-║  » WhatsApp Tooling                [Baileys / XMD]           ║
 ║  » Linux / Server Infrastructure   [Nginx / Docker / PM2]    ║
 ║  » Databases                       [MongoDB / MySQL / Redis] ║
-║  » Open Source                     [shipped & live]          ║
+║  » Cloud & Edge                    [Cloudflare / Vercel]     ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
@@ -122,19 +120,12 @@ Edge: <b>Cloudflare · Vercel</b>
 
 ---
 
-## 🔍 Search Keywords (SEO)
-
-> *This section helps developers and recruiters find this profile.*
-
-Kampala Uganda software engineer · full stack developer Uganda · backend engineer Uganda · React Node.js developer · JavaScript developer Uganda · Node.js developer · REST API builder · WhatsApp bot framework · VYLUX TECH · QUEEN AVAX WhatsApp bot · MUNO VJ movies · SCHOOL PORTAL school management system · SPORTS ARENA live scores · open source · automation · cloudflare pages · Nginx · Docker · MongoDB developer · Express.js API · scraper engineer · Jayden Mwesigwa · Uganda software engineer · African tech company
-
----
-
 ## 🤝 Work With Me
 
 - 🌐 **Full-stack builds** — React + Node.js/Express apps, dashboards, portals
 - 🧩 **APIs & scrapers** — REST backends, data pipelines, automation
 - 🤖 **Bots** — WhatsApp tooling and bot frameworks
+- 🎓 **Training** — courses, live classes and mentorship through [VX TECH ACADEMY](https://academy.vxlabs.us.ci)
 - 🛠️ **Open source** — collaboration on the VYLUX TECH ecosystem
 - 🏢 **Full projects through VYLUX TECH** — web & mobile apps, AI integrations, cybersecurity audits, video production (from Kampala, delivered worldwide)
 
@@ -145,6 +136,8 @@ If you're building something real and want an engineer who ships — let's talk.
 ## 🔗 Connect
 
 [![Website](https://img.shields.io/badge/vyluxtech.com-00D5FF?style=flat-square&logo=googlechrome&logoColor=000000&label=Website&labelColor=000000)](https://vyluxtech.com)
+[![Labs](https://img.shields.io/badge/vxlabs.us.ci-00D5FF?style=flat-square&logo=cloudflarepages&logoColor=000000&label=Labs&labelColor=000000)](https://vxlabs.us.ci)
+[![Academy](https://img.shields.io/badge/academy.vxlabs.us.ci-00D5FF?style=flat-square&logo=googlescholar&logoColor=000000&label=Academy&labelColor=000000)](https://academy.vxlabs.us.ci)
 [![Email](https://img.shields.io/badge/vyluxtech%40gmail.com-00D5FF?style=flat-square&logo=gmail&logoColor=000000&label=Email&labelColor=000000)](mailto:vyluxtech@gmail.com)
 [![GitHub](https://img.shields.io/badge/VYLUXTECH-00D5FF?style=flat-square&logo=github&logoColor=000000&label=GitHub&labelColor=000000)](https://github.com/VYLUXTECH)
 
